@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick Astley - Never Gonna Give You Up (Terminal Style)</title>
+    <style>
+        body {
+            background-color: #000;
+            color: #00ff00;
+            font-family: 'Courier New', monospace;
+            margin: 0;
+            padding: 20px;
+            overflow-x: hidden;
+            text-align: center;
+        }
+        .terminal {
+            border: 1px solid #00ff00;
+            padding: 20px;
+            background-color: #111;
+            box-shadow: 0 0 10px #00ff00;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .rick-gif {
+            max-width: 100%;
+            height: auto;
+            margin: 20px 0;
+        }
+        .blink {
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+        audio {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="terminal">
+        <h1>RICK ASTLEY TERMINAL</h1>
+        <p>Você foi Rickrolled! <span class="blink">_</span></p>
+        <img src="rickroll-roll.gif" alt="Rick Astley Dancing" class="rick-gif">
+        <p>Never gonna give you up, never gonna let you down... <span class="blink">_</span></p>
+       <audio id="rickAudio" loop>
+    <source src="rick.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio.
+</audio>
+
+<script>
+    // Os navegadores modernos exigem uma interação do usuário
+    window.addEventListener('click', function() {
+        var audio = document.getElementById('rickAudio');
+        audio.play();
+    }, { once: true }); // Executa apenas uma vez
+</script>
+    </div>
+</body>
+</html>
